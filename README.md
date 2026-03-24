@@ -1,12 +1,18 @@
 # Diabetes Prediction Using Machine Learning
 
+## Overview
+
+This project focuses on predicting the likelihood of diabetes using various machine learning algorithms. It involves end-to-end implementation including data preprocessing, exploratory data analysis, model building, and performance evaluation.
+
 ## Objective
+
+To build and compare multiple classification models for accurate prediction of diabetes based on medical and diagnostic features.
 
 ### Techniques Used
 
-- Data Cleaning
-- Data Visualization
-- Machine Learning Modeling
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Machine Learning Modeling & Evaluation
 
 ### Algortihms Used
 
